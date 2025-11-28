@@ -108,7 +108,7 @@ active_modules:
   tida_mcu:          
     module: TIDA010939
     config_module:
-      serial_port: /dev/ttyS2
+      serial_port: /dev/ttyTIDA939-MSP
       reset_gpio_chip: gpiochip0
       reset_gpio: 30
       baud_rate: 115200
